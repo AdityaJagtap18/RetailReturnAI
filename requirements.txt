@@ -1,0 +1,17 @@
+oracledb==4.0.1
+openai==1.92.2
+fastapi==0.136.3
+uvicorn==0.37.0
+fastmcp==3.4.2
+langchain==0.3.26
+langchain-openai==0.3.26
+sentence-transformers==5.5.1
+streamlit==1.46.1
+pydantic==2.11.7
+pydantic-settings==2.10.1
+python-dotenv==1.1.1
+httpx==0.28.1
+numpy==2.2.6
+pandas==2.3.0
+plotly==5.22.0
+requests==2.32.4
